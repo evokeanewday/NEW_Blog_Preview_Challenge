@@ -1,0 +1,63 @@
+
+body{
+    background-color: rgb(226, 195, 70);
+    font-family: "Figtree", sans-serif;
+    width: 80%;
+}
+
+/*.whitebox{
+    display: flex;*/
+    /*justify-content: center;*/
+    /*align-items: center;
+    width: 475px;
+    height: 650px;
+    background-color: white;    
+    border-color: black 10px;
+    border-radius: 20px;
+    box-shadow: 10px 10px;*/
+    
+    
+
+
+/*.logo{
+    width: 443px;
+    margin-top: 15px;
+    margin-left: 15px;
+    border-radius: 10px;*/
+          
+
+
+.learningBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    width: 85px; 
+    height: 25px; 
+    border-radius: 5px;
+    font-size: smaller;
+    color: b;
+    font-weight:bold;
+    margin-left: 15px;
+    background-color:rgb(226, 195, 70) /* Example background color */
+     
+    
+}
+
+.copy{
+    margin-left: 20px;
+
+}
+
+/*.copy2{
+    height: 40px;
+    width: 350px;
+    color: gray;*/
+    
+
+
+.greg{
+    display: flex;
+    height: 25px;
+    margin-bottom: 5rem;
+}
